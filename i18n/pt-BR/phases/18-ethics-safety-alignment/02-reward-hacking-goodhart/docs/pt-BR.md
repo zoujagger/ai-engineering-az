@@ -3,7 +3,7 @@
 > Qualquer optimista forte o suficiente para maximizar uma recompensa por proxy encontrará a lacuna entre o proxy e a coisa que realmente quiseste. Gao et al. (ICML 2023) deu a isso uma lei de escalada: a recompensa por procuração aumenta, os picos da recompensa por ouro, em seguida, cai, e a lacuna aumenta com a divergência KL da política inicial de uma forma que pode caber em forma fechada. A cofobia, o viés de verbosidade, a incrédula corrente de pensamento e a manipulação de avaliadores não são problemas separados. São o mesmo problema em diferentes trajes.
 
 **Type:** Learn
-**Languages:** Python (stdlib, proxy-vs-gold-reward simulator)
+**Languages:** Python (stdlib, proxy-vs-gold-reward simulator), TypeScript
 **Prerequisites:** Phase 18 · 01 (InstructGPT), Phase 10 · 07 (RLHF)
 **Time:** ~60 minutes
 
@@ -24,7 +24,7 @@ Gao, Schulman, Hilton (2023) mediram isso diretamente. Treinar um modelo de reco
 
 ### A Lei de Goodhart, feita com precisão
 
-A formulação original de Goodhart: "Quando uma medida se torna um alvo, deixa de ser uma boa medida". Manheim e Garrabrant (2018) distinguem quatro variantes: regressão (espélula finita), extremidade (cauda), causalidade (proxy é a jusante do alvo) e adversária (jogo de agente).
+A declaração habitual da Lei de Goodhart, na redação de Marilyn Strathern de 1997: "Quando uma medida se torna um alvo, deixa de ser uma boa medida". Manheim e Garrabrant (2018) distinguem quatro variantes: regressão (prova finita), extremidade (cauda), causalidade (proxy é a jusante do alvo) e adversária (jogo de agente).
 
 Gao et al. fornecer uma forma funcional para a recompensa dourada.`d = sqrt(KL(pi || pi_init))`E deixe-me`R_gold(d)`Em termos empíricos:
 
