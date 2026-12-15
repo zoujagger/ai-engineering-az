@@ -3,7 +3,7 @@
 > Cualquier optimizador lo suficientemente fuerte como para maximizar una recompensa por proxy encontrará la brecha entre el proxy y lo que realmente querías. Gao y otros. (ICML 2023) dio a esto una ley de escala: la recompensa por procuración aumenta, los picos de la recompensa por oro luego caen, y la brecha crece con la divergencia KL de la política inicial de una manera que se puede ajustar en forma cerrada. La cofobia, el sesgo de la verbosidad, la cadena de pensamiento infiel y la manipulación de evaluadores no son problemas separados. Son el mismo problema en diferentes trajes.
 
 **Type:** Learn
-**Languages:** Python (stdlib, proxy-vs-gold-reward simulator)
+**Languages:** Python (stdlib, proxy-vs-gold-reward simulator), TypeScript
 **Prerequisites:** Phase 18 · 01 (InstructGPT), Phase 10 · 07 (RLHF)
 **Time:** ~60 minutes
 
@@ -24,7 +24,7 @@ Gao, Schulman, Hilton (2023) midieron esto directamente. Entrenar un modelo de r
 
 ### La Ley de Goodhart, hecha precisa
 
-La formulación original de Goodhart: "Cuando una medida se convierte en un objetivo, deja de ser una buena medida". Manheim y Garrabrant (2018) distinguen cuatro variantes: regresiva (muestra finita), extrema (cola), causal (proxy es aguas abajo del objetivo) y adversarial (juego de agente).
+La declaración habitual de la Ley de Goodhart, en la redacción de Marilyn Strathern de 1997: "Cuando una medida se convierte en un objetivo, deja de ser una buena medida". Manheim y Garrabrant (2018) distinguen cuatro variantes: regresiva (muestra finita), extrema (colgas), causal (proxy es aguas abajo del objetivo) y adversarial (juegos de agente).
 
 Gao et al. dan una forma funcional para la recompensa de oro.`d = sqrt(KL(pi || pi_init))`y dejar que`R_gold(d)`No es una recompensa de oro.
 
