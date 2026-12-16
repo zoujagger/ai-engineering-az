@@ -3,7 +3,7 @@
 > Bất kỳ người tối ưu hóa đủ mạnh để tối đa hóa phần thưởng đại diện sẽ tìm ra khoảng cách giữa đại diện và thứ bạn thực sự muốn. Gao et al. (ICML 2023) đã đưa ra một luật quy mô: phần thưởng đại diện tăng, đỉnh thưởng vàng sau đó giảm, và khoảng cách tăng khi sự khác biệt KL từ chính sách ban đầu theo cách bạn có thể phù hợp trong hình thức đóng. Sự phân biệt, sự thiên vị về lời nói, chuỗi suy nghĩ bất trung và sự thao túng của các nhà đánh giá không phải là những vấn đề riêng biệt. Họ có cùng một vấn đề trong các bộ trang phục khác nhau.
 
 **Type:** Learn
-**Languages:** Python (stdlib, proxy-vs-gold-reward simulator)
+**Languages:** Python (stdlib, proxy-vs-gold-reward simulator), TypeScript
 **Prerequisites:** Phase 18 · 01 (InstructGPT), Phase 10 · 07 (RLHF)
 **Time:** ~60 minutes
 
@@ -24,7 +24,7 @@ Gao, Schulman, Hilton (2023) đo lường điều này trực tiếp. Đào tạ
 
 ### Luật của Goodhart, được làm chính xác
 
-Công thức ban đầu của Goodhart: "Khi một biện pháp trở thành mục tiêu, nó không còn là một biện pháp tốt nữa". Manheim và Garrabrant (2018) phân biệt bốn biến thể: ngược (đơn vị hữu hạn), cực (cái), nguyên nhân (bản quyền là dòng chảy xuống của mục tiêu) và đối kháng (trò chơi của đại lý). Đối với RLHF, cực + đối kháng là các chế độ thống trị.
+Tuyên bố thông thường của Luật Goodhart, trong định nghĩa năm 1997 của Marilyn Strathern: "Khi một biện pháp trở thành mục tiêu, nó không còn là một biện pháp tốt nữa". Manheim và Garrabrant (2018) phân biệt bốn biến thể: ngược (đơn vị hữu hạn), cực (cái), nguyên nhân (bản quyền là dòng chảy xuống của mục tiêu) và đối kháng (trò chơi đại lý). Đối với RLHF, cực + đối kháng là các chế độ thống trị.
 
 Gao et al. cho một hình thức chức năng cho phần thưởng vàng.`d = sqrt(KL(pi || pi_init))`và để `R_gold(d)`là phần thưởng vàng.
 
